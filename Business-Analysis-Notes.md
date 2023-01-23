@@ -75,16 +75,72 @@ link: https://www.bridging-the-gap.com/business-analysis-process/
 - Understand your role as business analyst. 
 - Which primary stakeholders do I engage in?
 - Understand the past work of the project. 
-  - So 
+
+2. Discover Primary Business Objectives
+- What are your stakeholder's expectations?
+- Are the business objections clear?
+
+3. Define Scope
+- Draft scope statement
+- Defining solution approach 
+
+4. Formulate Business Plan
+- Identify timelines
+- Figuring out what are the appropriate deliverables. 
+
+5. Define the detailed requirements 
+- Does the community need a specific feature? 
+- What are the requirements we need to meet expectations? 
+
+6. Support the technical implementation 
+- Technical implementation of team building, customizing and deploying software. 
+
+7. Help the Business Implement the Solution
+- Helping end users understand the process. 
+- Maintain organizational assets. 
+
+8. Assess value created by the solution
+- Evaluate progress made by team. 
+- Communicate results to sponser. 
 
 ## Research / Information Literacy
-
+link: https://sites.google.com/site/profvanselow/success/research?pli=1
+When researching you need to use credible resources and have a diverse portfolio of resources(books, articles, websites, etc). 
+Evaluate credibility to separate fact from fiction and try to stay on topic. 
+Use library resources and academic resources. 
 
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
+link: https://www.dirzon.com/file/telegram/HiLCoE%20-%20DRB1802/Microsoft%20Press%20Software%20Requirements%203%203rd%20Edition%20Aug%202013.pdf
 
+The business analyst has a primary responsibility analyze and document the needs of the project stakeholders. The analyst is the interpreter between the customer and software development team. 
+The must manage the scope of the project while also creating and managing plans.
+For agile projects, there will most likely be a project role such as a product owner who performs some business analyst tasks. 
+
+BA taks: 
+- Define business requirements 
+- Plan the requirements approach 
+- Identify project stakeholders and user classes
+- Elicit requirements 
+- Analyze requirements 
+- Document/Communicate requirements 
+- Manage requirements 
+
+BA skills: 
+- Active listening
+- Interviewing/Questioning 
+- Always ready to process new information
+- Be able to think at low and high levels of abstraction
+- Leadership skills 
+- Organization
+- Create structured analysis models
+
+Should have knowledge of the business, industry, and the organization. 
 
 ## "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
+link: https://www.dirzon.com/file/telegram/HiLCoE%20-%20DRB1802/Microsoft%20Press%20Software%20Requirements%203%203rd%20Edition%20Aug%202013.pdf
 
+Business requirements is a set of information that describes a need that leads to solutions to help facilitate business outcomes.
 
 # My Business Analysis
 I had to set up my Github, create an organization and a Kanban board and researched different e-commerce websites.
+link to business analysis: https://github.com/NikkisStickies/EcommerceWebsite/blob/main/Business%20Analysis.md
