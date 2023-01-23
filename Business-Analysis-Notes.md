@@ -112,9 +112,9 @@ Use library resources and academic resources.
 ## "Software Requirements" Weigers book Ch. 4 The business analyst
 link: https://www.dirzon.com/file/telegram/HiLCoE%20-%20DRB1802/Microsoft%20Press%20Software%20Requirements%203%203rd%20Edition%20Aug%202013.pdf
 
-The business analyst has a primary responsibility analyze and document the needs of the project stakeholders. The analyst is the interpreter between the customer and software development team. 
+The business analyst has a responsibility to examine and document the needs of the project stakeholders. The analyst is the interpreter between the customer and software development team. 
 The must manage the scope of the project while also creating and managing plans.
-For agile projects, there will most likely be a project role such as a product owner who performs some business analyst tasks. 
+For agile projects, there will probably be a role such as a product owner who performs some business analyst tasks. 
 
 BA taks: 
 - Define business requirements 
@@ -140,6 +140,25 @@ Should have knowledge of the business, industry, and the organization.
 link: https://www.dirzon.com/file/telegram/HiLCoE%20-%20DRB1802/Microsoft%20Press%20Software%20Requirements%203%203rd%20Edition%20Aug%202013.pdf
 
 Business requirements is a set of information that describes a need that leads to solutions to help facilitate business outcomes.
+Vision - the ultimate vision for the product meeting all business objectives
+- should change relatively slow 
+Scope- Describes the part of the product vision we are addressing. (Ensures we are talking about the same thing for the immediate project). 
+
+The vision and scope document collects the business requirements into a single document that sets the stage for developement work. 
+- The owner is project's executive sponser, funding authority or someone in a similar 
+- The scope is only defined at the high level. 
+<img width="298" alt="Screen Shot 2023-01-22 at 11 17 33 PM" src="https://user-images.githubusercontent.com/45884571/213965124-3f7db2ab-fac7-493a-8584-040858ee04ba.png">
+role. 
+When writing the vision statement it should summarize a long term purpose of the product. 
+A business assumption is a statement that is believed to be true without proof. They can keep you from meeting business expectations. 
+In the vision and scope document you need to list the products major features and user capabilities. 
+- Along with the limitations and exclusions.
+Stakeholders: People actively involved in the project and affected by the outcome. 
+Context diagram: Illustrates the boundaries and connections between the system and the environment. 
+- Ecosystem Map: Shows all systems related to the system of interest that interact with another. 
+- Feature tree: a visual depiction of the product's features organized in group. 
+
+For agile projects, development is formed in a series of fixed timebox iterations. 
 
 # My Business Analysis
 I had to set up my Github, create an organization and a Kanban board and researched different e-commerce websites.
