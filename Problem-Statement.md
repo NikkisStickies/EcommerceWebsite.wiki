@@ -3,5 +3,5 @@ The Nikki Stickie’s Company is facing a problem where they have no distributio
 
 # Assumptions
 * There is a substantial number of people who journal and are looking for easy ways to express themselves which are answerable by our stickers. 
-*There is a demand for our product given the competitive price point. 
+* There is a demand for our product given the competitive price point. 
 * A e-commerce website is the best distribution chaneel for the company because it is easily mainatinable and will save the company money on marketing. 
