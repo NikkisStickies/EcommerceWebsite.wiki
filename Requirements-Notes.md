@@ -1,6 +1,6 @@
 # General Requirement Statement Notes 
 ## Product and Process Requirements 
-Product requirements are focused on what the software product or system should do, while process requirements are focused on how the software product or system should be developed or maintained. A product requirement specifies a characteristic or constraint that a software product or system must meet such as performance or functionality. Process requirements specify a constraint on the development or maintenance of the product. 
+Product requirements are focused on what the software product or system should do, while process requirements are focused on how the software product or system should be developed or maintained. A product requirement specifies a behavior that the product should exhibit. Process requirements specify a constraint on the development or maintenance of the product. 
 
 ## Functional and Nonfunctional Requirements 
 Functional requirements define a behavior or functionality the system should provide. A nonfunctional requirement defines a characteristic the system should exhibit. Functional requirements help make sure that the product has the necessary features and functions to meet the needs of its users or stakeholders. Nonfunctional requirements ensure that the system or product meets the needed level of quality, performance, and usability.
