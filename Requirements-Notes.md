@@ -87,3 +87,5 @@ Language Criteria Traceable:
    The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
 
 ## Requirements attributes
+   The unique identifier EC-01 is an identifier to help follow the requirement through the development of the project. It will serve as an identifier throughout planning, design, development, testing, and deployment. It can also follow any changes made to the requirement if any different functionalities are required. It will finally help show if the requirement is met after testing.
+
