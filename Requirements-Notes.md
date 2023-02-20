@@ -37,10 +37,53 @@ The selection and use of tools should be guided by the organization's policies a
 ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018) - Section 5.2.8. International Organization for Standardization.
 
 # Sample Requirement Statement
+The e-commerce website should have a design that is user-friendly and gives the users the option to search, browse, and buy from a selection of stickers and filter or sort by category, size, price, style, and color.
 
 ## Characteristics of this individual requirement
+Characteristic Necessary:
+    The requirement is necessary to the stakeholders' needs and goals. Nikki's Stickers should have a user-friendly design with the ability to search, browse, filter, sort, and buy stickers.
+
+Characteristic Concise:
+   The requirement is clear and easy to understand. There is no unnecessary or murky information because it defines a single functionality for website.
+
+Characteristic Complete:
+   The requirement describes the pertinent information that the stakeholder needs. It covers the functionality required by an e-commerce sticker website.  
+
+Characteristic Consistent:
+   The requirement is consistent for stakeholder needs and goals, and it does not copy other requirements.
+
+Characteristic Feasible:
+   The requirement is feasible considering the limits of the project presented. A user-friendly design to search, browse, buy, filter, and sort through a selection of stickers is very common for existing websites.
+
+Characteristic Modifiable:
+   The requirement is adaptable, agile, and responsive to change, if the stakeholders decide a new path for the project. Each of the filtering, sorting, and browsing portion of the UI can be modified for the future.
+
+Characteristic Traceable:
+   The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
 
 ## Requirements language criteria
+Language Criteria Testable: 
+   The requirement is testable to see if it has met the objectives of the stakeholders. The good UI, searching, browsing, sorting, filtering, and buying functionalities can be evaluated by users during the testing phase.
+
+Language Criteria Unambiguous: 
+   The requirement is unambiguous because it defines the design and functionality requirements for the e-commerce website for stickers with clear terms like browsing, filtering, buying, and sorting.
+
+Language Criteria Complete: 
+   The requirement covers all pertinent information for the stakeholders' goals. It defines the design and functionality requirements for website browsing, filtering, sorting, and buying.
+
+Language Criteria Consistent: 
+   The requirement does not copy or contradict other requirements and meets stakeholders' needs.
+
+Language Criteria Feasible: 
+  The requirement is feasible within the project constraints. It is user-friendly with search, filter, and browsing functionalities that are common for e-commerce designs. 
+
+Language Criteria Necessary: 
+   The requirement is necessary to the stakeholders' needs and goals. Nikki's Stickers should have a user-friendly design with the ability to search, browse, filter, sort, and buy stickers.
+
+Language Criteria Modifiable: 
+   The requirement is adaptable, agile, and responsive to change, if the stakeholders decide a new path for the project. Each of the filtering, sorting, and browsing portion of the UI can be modified for the future.
+
+Language Criteria Traceable: 
+   The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
 
 ## Requirements attributes
-
