@@ -65,32 +65,15 @@ Characteristic Traceable:
    The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
 
 ## Requirements language criteria
-Language Criteria Testable: 
-   The requirement is testable to see if it has met the objectives of the stakeholders. The good UI, searching, browsing, sorting, filtering, and buying functionalities can be evaluated by users during the testing phase.
 
-Language Criteria Unambiguous: 
-   The requirement is unambiguous because it defines the design and functionality requirements for the e-commerce website for stickers with clear terms like browsing, filtering, buying, and sorting.
+The importance of clarity and unambiguity in the requirements language is strong; They need to be clear, concise, and unambiguous with understandable language to the stakeholders involved. This requirement follows these practices by avoiding jargon or technical terms:
+-   The functionality and design requirements such as browsable and searchable are common terms for e-commerce websites. 
+-   There is no passive voice and instead it uses active. 
+-   Phrases that could be considered subjective or vague are avoided.
+-   There are no inconsistent terms in the requirement listed.
+-   The use of wireframes is incorporated into the project to demonstrate this requirement's design and functionality. The wireframes cover the general layout of the website as well as the searching, browsing, filtering and sorting, and buying of stickers.
 
-Language Criteria Complete: 
-   The requirement covers all pertinent information for the stakeholders' goals. It defines the design and functionality requirements for website browsing, filtering, sorting, and buying.
-
-Language Criteria Consistent: 
-   The requirement does not copy or contradict other requirements and meets stakeholders' needs.
-
-Language Criteria Feasible: 
-  The requirement is feasible within the project constraints. It is user-friendly with search, filter, and browsing functionalities that are common for e-commerce designs. 
-
-Language Criteria Correctness: 
-   The requirement clearly outlines and coincides with the stakeholders' needs and goals. Nikki's Stickers should have a user-friendly design with the ability to search, browse, filter, sort, and buy stickers.
-
-Language Criteria Modifiable: 
-   The requirement is adaptable, agile, and responsive to change, if the stakeholders decide a new path for the project. Each of the filtering, sorting, and browsing portion of the UI can be modified for the future.
-
-Language Criteria Traceable: 
-   The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
-
-Language Criteria Prioritization:
-   The requirement can be prioritized based off the importance to stakeholders because it clearly outlines the needed design and functionality which fall in line with needs and goals of the project.
+These language criteria allow this requirement to better communicate the needed design and functionality for the stakeholder.
 
 ## Requirements attributes
    The unique identifier EC-01 is an identifier to help follow the requirement through the development of the project. It will serve as an identifier throughout planning, design, development, testing, and deployment. It can also follow any changes made to the requirement if any different functionalities are required. It will finally help show if the requirement is met after testing to see if the needed functionalities of UI to search, browser, filter, sort, and buy are functioning.
