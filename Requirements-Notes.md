@@ -80,14 +80,17 @@ Language Criteria Consistent:
 Language Criteria Feasible: 
   The requirement is feasible within the project constraints. It is user-friendly with search, filter, and browsing functionalities that are common for e-commerce designs. 
 
-Language Criteria Necessary: 
-   The requirement is necessary to the stakeholders' needs and goals. Nikki's Stickers should have a user-friendly design with the ability to search, browse, filter, sort, and buy stickers.
+Language Criteria Correctness: 
+   The requirement clearly outlines and coincides with the stakeholders' needs and goals. Nikki's Stickers should have a user-friendly design with the ability to search, browse, filter, sort, and buy stickers.
 
 Language Criteria Modifiable: 
    The requirement is adaptable, agile, and responsive to change, if the stakeholders decide a new path for the project. Each of the filtering, sorting, and browsing portion of the UI can be modified for the future.
 
 Language Criteria Traceable: 
    The requirement is traceable to the stakeholders' goals and is easily followable throughout the project development. The requirement is connected to the stakeholders' need of a strong UI and marketing of stickers.
+
+Language Criteria Prioritization:
+   The requirement can be prioritized based off the importance to stakeholders because it clearly outlines the needed design and functionality which fall in line with needs and goals of the project.
 
 ## Requirements attributes
    The unique identifier EC-01 is an identifier to help follow the requirement through the development of the project. It will serve as an identifier throughout planning, design, development, testing, and deployment. It can also follow any changes made to the requirement if any different functionalities are required. It will finally help show if the requirement is met after testing to see if the needed functionalities of UI to search, browser, filter, sort, and buy are functioning.
