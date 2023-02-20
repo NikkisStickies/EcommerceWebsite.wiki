@@ -35,3 +35,12 @@ Tool support is considered for activities related to requirements engineering.
 The selection and use of tools should be guided by the organization's policies and procedure
 
 ISO/IEC/IEEE. (2018). Systems and software engineering -- Life cycle processes -- Requirements engineering (ISO/IEC/IEEE 29148:2018) - Section 5.2.8. International Organization for Standardization.
+
+# Sample Requirement Statement
+
+## Characteristics of this individual requirement
+
+## Requirements language criteria
+
+## Requirements attributes
+
