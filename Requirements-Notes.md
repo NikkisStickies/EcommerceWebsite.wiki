@@ -46,6 +46,9 @@ Characteristic Necessary:
 Characteristic Concise:
    The requirement is clear and easy to understand. There is no unnecessary or murky information because it defines a single functionality for website.
 
+Characteristic Verifiable:
+   The requirement has functionalities, such as searching, browsing, filtering, sorting, and buying, that are verifiable during testing to ensure that it meets the those defined necessities. 
+
 Characteristic Complete:
    The requirement describes the pertinent information that the stakeholder needs. It covers the functionality required by an e-commerce sticker website.  
 
