@@ -15,7 +15,7 @@ Stickers: Photos that can be applied on surfaces that can be used for business a
 ## Major stakeholders 
 -   Nicole Leser – 99.99% stake (Founder, creative, and manager)
 -   Jack Leser – 0.01% stake (External help)
--   Tara Trom - 1%
+-   Tara Trom - 1% (Creative, Manager, Web/Graphic Designer)
 # References
 The sites that were referred to for this BRS were both Etsy and Amazon for their e-commerce business model and requirements. 
 
