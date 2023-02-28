@@ -142,3 +142,37 @@ When the user chooses the view the product details on a specific product they ar
 ![Screen Shot 2023-02-13 at 9 59 43 PM](https://user-images.githubusercontent.com/45884571/218628866-7f2d4cc3-1503-402a-a204-638289fa7811.jpeg)
 When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. The will see the total price on the side and be given the option to either continue shopping or checkout. 
 
+
+# Identification
+## Title: Nikki's Stickies E-commerce Website
+## Revision Notice: Version 1.0, February 27, 2023
+
+# Front Matter
+## Table of Contents: 
+1. Introduction
+2. References 
+3. Business Management Requirements 
+4. Business Operational Requirements
+5. Preliminary Operational Concept of Proposed System
+6. Other Preliminary Life Cycle Concepts
+7. Project Constraints 
+8. Appendix 
+
+## List of Figures 
+* Figure 1: Mid-Fidelity Wireframe
+
+## List of Tables: 
+* Table 1: Non-Functional Requirements
+
+# Definitions
+E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
+
+# References 
+* SWEBOK 
+* ISO/IEC/IEEE 29148-2018
+
+# Acronyms and Abbreviations 
+* BRS: Business Requirements Specification
+* IEEE: Institute of Electrical and Electronics Engineers 
+* ISO: International Organization for Standardization
+ 
