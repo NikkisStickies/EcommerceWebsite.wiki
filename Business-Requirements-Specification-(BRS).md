@@ -120,10 +120,10 @@ The constraits of performing the project within cost and schedule are aquiring s
 # Appendix
 
 ## Acronyms and abbreviations
-BRS: Business Requirements Specification is a business solution in terms of customer needs to capture client expectations and provide a starting point for the software development teams.
-DTC: Direct-to-consumer is a retail business model which sells products directly to customers.
-E-commerce: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
-SQL: Structured Query Language is an international language standard for database manipulation.
+-  BRS: Business Requirements Specification is a business solution in terms of customer needs to capture client expectations and provide a starting point for the software development teams.
+-  DTC: Direct-to-consumer is a retail business model which sells products directly to customers.
+-  E-commerce: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
+-  SQL: Structured Query Language is an international language standard for database manipulation.
 
 ## Mid-Fidelity Wireframe
 ### Shop All Page
