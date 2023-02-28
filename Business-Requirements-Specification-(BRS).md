@@ -4,7 +4,7 @@
 ## Revision Notice: Version 1.0, February 27, 2023
 
 # Front Matter
-## Table of Contents: 
+## Table of Contents
 1. Introduction
 2. References 
 3. Business Management Requirements 
@@ -17,7 +17,7 @@
 ## List of Figures 
 * Figure 1: Mid-Fidelity Wireframe
 
-## List of Tables: 
+## List of Tables
 * Table 1: Non-Functional Requirements
 
 # Definitions
