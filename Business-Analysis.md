@@ -7,15 +7,20 @@ The purpose of this business is to provide a new outlet for people to express th
 The organization is named Nikki’s Stickies because it’s a fun and catchy name that represents the product and the owner in one name. The business scope is to help people who want to express themselves through customizable art, help with journal therapy, and possibly to help businesses get their names out. The website will allow people to grab a photo or custom design their own and the website will turn it into one or many stickers.  The business will have a database for customers and will be able to track their past and current orders. The business will hold the user’s personal information so that the user does not have to put down the shipping/billing every time. 
 
 ## Overview
-The website will be split into many divisions that will allow people to create stickers for certain reasons, such as, personal (therapy, design, and creativity) and business (promotion, eye popping, and informative). The external entities are related to the internal divisions because the people and businesses can all buy, sell, and use the product.
+The website will be split into many divisions that will allow people to create stickers for certain reasons, such as, personal (therapy, design, and creativity) and business (promotion, eye-popping, and informative). The external entities are related to the internal divisions because the people and businesses can all buy, sell, and use the product.
 
 ## Definitions 
 Stickers: Photos that can be applied on surfaces that can be used for business and design purposes.
 
 ## Major stakeholders 
--   Nicole Leser – 99.99% stake (Founder, creative, and manager)
+1. Product Owner/C-Suite
+-   Nicole Leser – 99.99% stake (Founder, CEO)
+2. Product Manager
+-   Tara Trom - 1% (Product Manager)
+3. Employees/Team members
 -   Jack Leser – 0.01% stake (External help)
--   Tara Trom - 1% (Creative, Manager, Web/Graphic Designer)
+4. Customers
+
 # References
 The sites that were referred to for this BRS were both Etsy and Amazon for their e-commerce business model and requirements. 
 
