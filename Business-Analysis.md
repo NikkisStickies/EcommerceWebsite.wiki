@@ -7,11 +7,11 @@ The purpose of this business is to provide a new outlet for people to express th
 The organization is named Nikki’s Stickies because it’s a fun and catchy name that represents the product and the owner in one name. The business scope is to help people who want to express themselves through customizable art, help with journal therapy, and possibly help businesses get their names out. The website will allow people to grab a photo or custom design their own and the website will turn it into one or many stickers.  The business will have a database for customers and will be able to track their past and current orders. The business will hold the user’s personal information so that the user does not have to put down the shipping/billing every time. 
 
 ## Overview
-The website will be split into many divisions that will allow people to create stickers for certain reasons, such as, personal (therapy, design, and creativity) and business (promotion, eye-popping, and informative). The external entities are related to the internal divisions because the people and businesses can all buy, sell, and use the product.
+The website will be split into many divisions that will allow people to create stickers for certain reasons, such as personal (therapy, design, and creativity) and business (promotion, eye-popping, and informative). The external entities are related to the internal divisions because the people and businesses can all buy, sell, and use the product.
 
 ## Definitions 
-E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
-Stickers: Photos that can be applied on surfaces that can be used for business and design purposes.
+* E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
+* Stickers: Photos that can be applied on surfaces that can be used for business and design purposes.
 
 ## Major stakeholders 
 1. Product Owner/C-Suite
@@ -43,7 +43,7 @@ The business model is based on e-commerce and direct-to-consumer (DTC). The proc
 5. Create and ship stickers
 
 ## Information environment
-We are planning to create a business that caters to the needs of everyone when it comes to stationary. That is why the portfolio is so diverse and we have stationary, journal therapy, and customizable stickers. The long term goal is for our customer acquisition to be as close to zero as possible. We can do this by gaining a bigger following on social media so marketing costs can go down. The database will be made with Python and SQL to properly store our items and the user's data. 
+We are planning to create a business that caters to the needs of everyone when it comes to stationery. That is why the portfolio is so diverse and we have stationary, journal therapy, and customizable stickers. The long-term goal is for our customer acquisition to be as close to zero as possible. We can do this by gaining a bigger following on social media so marketing costs can go down. The database will be made with Python and SQL to properly store our items and the user's data. 
 
 # Business operational requirements
 
