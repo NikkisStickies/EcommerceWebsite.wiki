@@ -159,5 +159,6 @@ When the user enters this page there will be an itemized list of the items they 
 * <a href="https://www.flaticon.com/free-stickers/creativity" title="creativity stickers">Creativity stickers created by Stickers - Flaticon</a>
 * <a href="https://www.flaticon.com/free-stickers/accounting" title="accounting stickers">Accounting stickers created by paulalee - Flaticon</a>
 * <a href="https://www.flaticon.com/free-stickers/supermarket" title="supermarket stickers">Supermarket stickers created by smashingstocks - Flaticon</a>
+* <a href="https://www.flaticon.com/free-stickers/lock" title="lock stickers">Lock stickers created by smashingstocks - Flaticon</a>
 
 
