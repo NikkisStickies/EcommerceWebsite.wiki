@@ -15,7 +15,7 @@ Stickers: Photos that can be applied on surfaces that can be used for business a
 
 ## Major stakeholders 
 1. Product Owner/C-Suite
--   Nicole Leser – 99.99% stake (Founder, CEO)
+-   Nicole Leser – 98.99% stake (Founder, CEO)
 2. Product Manager
 -   Tara Trom - 1% (Product Manager)
 3. Employees/Team members
