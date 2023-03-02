@@ -6,7 +6,7 @@
 # Front Matter
 ## Table of Contents
 1. Introduction
-1.1 Business purpose
+ 1.1  Business purpose
 1.2 Business scope
 1.3 Business overview
 1.4 Definitions
