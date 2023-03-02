@@ -157,6 +157,6 @@ When the user enters this page there will be an itemized list of the items they 
 ### References 
 * <a href="https://www.flaticon.com/free-stickers/have-a-nice-day" title="have a nice day stickers">Have a nice day stickers created by Stickers - Flaticon</a>
 * <a href="https://www.flaticon.com/free-stickers/creativity" title="creativity stickers">Creativity stickers created by Stickers - Flaticon</a>
-*  Accounting stickers created by paulalee - Flaticon</a>
+* <a href="https://www.flaticon.com/free-stickers/accounting" title="accounting stickers">Accounting stickers created by paulalee - Flaticon</a>
 
 
