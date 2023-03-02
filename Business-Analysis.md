@@ -58,7 +58,8 @@ Website:
 ## Business operational policies and rules
 
 > Business Rules
-![2023-03-02 (3)](https://user-images.githubusercontent.com/117126258/222578178-8dee7925-bb1d-4857-ad99-924f6c07ac48.png)
+![2023-03-02 (3)](https://user-images.githubusercontent.com/117126258/222579253-1f3fc3c3-67ac-4a36-9ff0-e53fabdb5dfb.png)
+
 
 
 
