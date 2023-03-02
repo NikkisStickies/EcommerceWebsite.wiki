@@ -50,5 +50,9 @@ When the user chooses the view the product details on a specific product they ar
 ![Screen Shot 2023-02-13 at 9 59 43 PM](https://user-images.githubusercontent.com/45884571/218628866-7f2d4cc3-1503-402a-a204-638289fa7811.jpeg)
 When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. The will see the total price on the side and be given the option to either continue shopping or checkout. 
 
+### References 
+<a href="https://www.flaticon.com/free-stickers/have-a-nice-day" title="have a nice day stickers">Have a nice day stickers created by Stickers - Flaticon</a>
+
+
 Link to BRS: https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis
  
