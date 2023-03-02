@@ -46,21 +46,18 @@ The business model is based on e-commerce and direct-to-consumer (DTC). The proc
 We are planning to create a business that caters to the needs of everyone when it comes to stationary. That is why the portfolio is so diverse and we have stationary, journal therapy, and customizable stickers. The long term goal is for our customer acquisition to be as close to zero as possible. We can do this by gaining a bigger following on social media so marketing costs can go down. The database will be made with Python and SQL to properly store our items and the user's data. 
 
 # Business operational requirements
-![2023-03-02](https://user-images.githubusercontent.com/117126258/222517815-69fff224-f08b-4959-81f0-cdc87ed884bb.png)
-## Business processes
-Printer:
--   Needs to have ink
--   Needs specific paper 
 
+## Business processes
 Website:
 -   Needs accessibility
--   Needs functionality
--   Needs to be easy to use
+-   Need to be functional where a user can browse the products, add them to a shopping cart and purchase them.  
+-   Needs to have a payment processing provider. 
+-   Needs a way to store user information and make it private to outside users using a database. 
 
 
 ## Business operational policies and rules
 The operational policies must hold users’ information safely. Stickers will be reviewed and evaluated if they can be made. Prices will not change from what the website states. 
-
+![2023-03-02](https://user-images.githubusercontent.com/117126258/222517815-69fff224-f08b-4959-81f0-cdc87ed884bb.png)
 
 ## Business operational constraints
 -   Time able to work on stickers
