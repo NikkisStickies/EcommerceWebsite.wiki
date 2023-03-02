@@ -41,7 +41,7 @@
 * Figure 1: Mid-Fidelity Wireframe (Mid-Fidelity Wireframes)
 
 ## List of Tables
-* Table 1: Non-Functional Requirements (Business operational requirements)
+* Table 1: Non-Functional Requirements (Business operational policies and rules)
 
 # Definitions
 E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
