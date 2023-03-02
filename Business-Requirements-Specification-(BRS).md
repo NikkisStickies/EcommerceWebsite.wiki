@@ -39,6 +39,7 @@
 
 ## List of Figures 
 * Figure 1: Mid-Fidelity Wireframe (Mid-Fidelity Wireframes)
+* Figure 2: Business Structure Hierarchy (Business Structure)
 
 ## List of Tables
 * Table 1: Non-Functional Requirements (Business operational policies and rules)
