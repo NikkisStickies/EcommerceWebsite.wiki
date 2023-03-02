@@ -61,6 +61,8 @@ Website:
 ## Business operational policies and rules
 The operational policies must hold users’ information safely. Stickers will be reviewed and evaluated if they can be made. Prices will not change from what the website states. 
 
+![2023-03-02](https://user-images.githubusercontent.com/117126258/222517815-69fff224-f08b-4959-81f0-cdc87ed884bb.png)
+
 ## Business operational constraints
 -   Time able to work on stickers
 -   Size of the stickers
