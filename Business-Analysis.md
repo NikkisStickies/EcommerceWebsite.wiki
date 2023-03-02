@@ -74,7 +74,7 @@ Website:
 -   The data structure that holds the orders will be in a queue and the customers that ordered first will be worked on first. First come first serve.
 -   Stickers drafts will first be sent to the customer, before mass producing or shipping, either via email or text.
 ## Business structure
-The business will be run at home with a printer that is made for making quality stickers. The sticker materials will be American Quality products. The process may include more people, but the business is mainly run and operated by Nicole Leser.
+The business will be run at home with a printer that is made for making quality stickers. The sticker materials will be American Quality products. The process may include more people, but the business is mainly run and operated by Nicole Leser who is the CEO. The product manager is Tara Trom. There is another stakeholder who is contracted named Jack Leser. 
 
 # Preliminary operational concept of proposed system
 
