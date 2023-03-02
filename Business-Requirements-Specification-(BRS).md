@@ -34,21 +34,20 @@ E-commerce website: Electronic commerce is online business transactions and inte
 
 
 ## Mid-Fidelity Wireframe
-### Shop All Pa
-<img width="895" alt="Screen Shot 2023-03-02 at 12 31 47 PM" src="https://user-images.githubusercontent.com/45884571/222506670-19fe90ba-5dca-48d7-af75-c75f3e86b194.png">
-ge
-This is the “Shop All” page where you could look at different categories of stickers to browse through. There are three categories but it is scrollable if more categories are to be added. 
+### Shop All Page
 
+This is the “Shop All” page where you could look at different categories of stickers to browse through. There are three categories but it is scrollable if more categories are to be added. 
+<img width="903" alt="Screen Shot 2023-03-02 at 12 38 25 PM" src="https://user-images.githubusercontent.com/45884571/222508375-7687bee2-cdc1-46d2-9a94-505310987777.png">
 ### Shop - Funny Stickers Page
 <img width="895" alt="Screen Shot 2023-03-02 at 12 31 57 PM" src="https://user-images.githubusercontent.com/45884571/222506818-fa607d9e-a5d8-47b8-b620-a3743944a41a.png">
 When a user chooses the Funny Stickers category to browse through, they are redirected to this page called the “Shop - Funny Stickers” page. They have the option to either view the product in more detail or buy it now. They could filter through the option based on popularity, price, and size. 
 
 ### View Product Page
-<img width="894" alt="Screen Shot 2023-03-02 at 12 32 09 PM" src="https://user-images.githubusercontent.com/45884571/222506895-1c871ef4-cb9a-4f92-956e-6234e55c4729.png">
+<img width="906" alt="Screen Shot 2023-03-02 at 12 38 36 PM" src="https://user-images.githubusercontent.com/45884571/222508521-4e6b2f99-f093-4d2a-88bc-c2d005433df9.png">
 When the user chooses the view the product details on a specific product they are directed to this page. They will have information about the product and have the option to either buy the product now or add it to the cart. If they chose to add to the cart they will be directed to the shopping cart page. 
 
 ### Shopping Cart Page
-<img width="893" alt="Screen Shot 2023-03-02 at 12 32 21 PM" src="https://user-images.githubusercontent.com/45884571/222506975-13ae75db-c7c5-4d33-a304-db77514a3299.png">
+<img width="899" alt="Screen Shot 2023-03-02 at 12 38 47 PM" src="https://user-images.githubusercontent.com/45884571/222508863-c874b5c8-8007-412f-beca-a97f2768c2f0.png"
 When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. They will see the total price on the side and be given the option to either continue shopping or checkout. 
 
 ### References 
