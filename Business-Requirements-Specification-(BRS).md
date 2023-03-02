@@ -5,20 +5,42 @@
 
 # Front Matter
 ## Table of Contents
-1. Introduction
-2. References 
-3. Business Management Requirements 
-4. Business Operational Requirements
-5. Preliminary Operational Concept of Proposed System
-6. Other Preliminary Life Cycle Concepts
-7. Project Constraints 
-8. Appendix 
+### 1. Introduction
+### 1.1 Business purpose
+### 1.2 Business scope
+### 1.3 Business overview
+### 1.4 Definitions
+### 1.5 Major stakeholders
+### 2. References
+### 3. Business management requirements
+### 3.1 Business environment
+### 3.2 Mission, goals, and objectives
+### 3.3 Business model
+### 3.4 Information environment 
+### 4. Business operational requirements
+### 4.1 Business processes
+### 4.2 Business operational policies and rules
+### 4.3 Business operational constraints
+### 4.4 Business operational modes
+### 4.5 Business operational quality
+### 4.6 Business structure
+### 5. Preliminary operational concept of proposed system
+### 5.1 Preliminary operational concept 
+### 5.2 Preliminary operational scenarios
+### 6. Other preliminary life-cycle concepts
+### 6.1 Preliminary acquisition concept
+### 6.2 Preliminary deployment concept
+### 6.3 Preliminary support concept
+### 6.4 Preliminary retirement concept
+### 7. Project Constraints
+### 8. Appendix
+### 8.1 Acronyms and abbreviations
 
 ## List of Figures 
-* Figure 1: Mid-Fidelity Wireframe
+* Figure 1: Mid-Fidelity Wireframe (https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis)
 
 ## List of Tables
-* Table 1: Non-Functional Requirements
+* Table 1: Non-Functional Requirements (https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis)
 
 # Definitions
 E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
@@ -32,28 +54,6 @@ E-commerce website: Electronic commerce is online business transactions and inte
 * IEEE: Institute of Electrical and Electronics Engineers 
 * ISO: International Organization for Standardization
 
-
-## Mid-Fidelity Wireframe
-### Shop All Page
-
-This is the “Shop All” page where you could look at different categories of stickers to browse through. There are three categories but it is scrollable if more categories are to be added. 
-<img width="903" alt="Screen Shot 2023-03-02 at 12 38 25 PM" src="https://user-images.githubusercontent.com/45884571/222508375-7687bee2-cdc1-46d2-9a94-505310987777.png">
-### Shop - Funny Stickers Page
-<img width="895" alt="Screen Shot 2023-03-02 at 12 31 57 PM" src="https://user-images.githubusercontent.com/45884571/222506818-fa607d9e-a5d8-47b8-b620-a3743944a41a.png">
-When a user chooses the Funny Stickers category to browse through, they are redirected to this page called the “Shop - Funny Stickers” page. They have the option to either view the product in more detail or buy it now. They could filter through the option based on popularity, price, and size. 
-
-### View Product Page
-<img width="906" alt="Screen Shot 2023-03-02 at 12 38 36 PM" src="https://user-images.githubusercontent.com/45884571/222508521-4e6b2f99-f093-4d2a-88bc-c2d005433df9.png">
-When the user chooses the view the product details on a specific product they are directed to this page. They will have information about the product and have the option to either buy the product now or add it to the cart. If they chose to add to the cart they will be directed to the shopping cart page. 
-
-### Shopping Cart Page
-<img width="899" alt="Screen Shot 2023-03-02 at 12 38 47 PM" src="https://user-images.githubusercontent.com/45884571/222508863-c874b5c8-8007-412f-beca-a97f2768c2f0.png"
-When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. They will see the total price on the side and be given the option to either continue shopping or checkout. 
-
-### References 
-<a href="https://www.flaticon.com/free-stickers/have-a-nice-day" title="have a nice day stickers">Have a nice day stickers created by Stickers - Flaticon</a>
-<a href="https://www.flaticon.com/free-stickers/creativity" title="creativity stickers">Creativity stickers created by Stickers - Flaticon</a>
-https://www.flaticon.com/stickers-pack/love-364
 
 Link to BRS: https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis
  
