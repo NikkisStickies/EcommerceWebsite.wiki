@@ -10,6 +10,7 @@ The organization is named Nikki’s Stickies because it’s a fun and catchy nam
 The website will be split into many divisions that will allow people to create stickers for certain reasons, such as, personal (therapy, design, and creativity) and business (promotion, eye-popping, and informative). The external entities are related to the internal divisions because the people and businesses can all buy, sell, and use the product.
 
 ## Definitions 
+E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
 Stickers: Photos that can be applied on surfaces that can be used for business and design purposes.
 
 ## Major stakeholders 
@@ -22,7 +23,9 @@ Stickers: Photos that can be applied on surfaces that can be used for business a
 4. Customers
 
 # References
-The sites that were referred to for this BRS were both Etsy and Amazon for their e-commerce business model and requirements. 
+* SWEBOK 
+* ISO/IEC/IEEE 29148-2018
+* The sites that were referred to for this BRS were both Etsy and Amazon for their e-commerce business model and requirements. 
 
 # Business management requirements
 ## Business environment
@@ -43,6 +46,7 @@ The business model is based on e-commerce and direct-to-consumer (DTC). The proc
 We are planning to create a business that caters to the needs of everyone when it comes to stationary. That is why the portfolio is so diverse and we have stationary, journal therapy, and customizable stickers. The long term goal is for our customer acquisition to be as close to zero as possible. We can do this by gaining a bigger following on social media so marketing costs can go down. The database will by made with Python and SQL to properly store our items and the user's data. 
 
 # Business operational requirements
+
 ## Business processes
 Printer:
 -   Needs to have ink
@@ -124,11 +128,13 @@ The constraits of performing the project within cost and schedule are aquiring s
 
 # Appendix
 
-## Acronyms and abbreviations
--  BRS: Business Requirements Specification is a business solution in terms of customer needs to capture client expectations and provide a starting point for the software development teams.
--  DTC: Direct-to-consumer is a retail business model which sells products directly to customers.
--  E-commerce: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
--  SQL: Structured Query Language is an international language standard for database manipulation.
+## Acronyms and Abbreviations 
+* BRS: Business Requirements Specification
+* IEEE: Institute of Electrical and Electronics Engineers 
+* ISO: International Organization for Standardization
+*  DTC: Direct-to-consumer is a retail business model which sells products directly to customers.
+*  E-commerce: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
+*  SQL: Structured Query Language is an international language standard for database manipulation.
 
 
 
