@@ -56,6 +56,11 @@ Website:
 
 
 ## Business operational policies and rules
+
+Business Rules
+![2023-03-02 (3)](https://user-images.githubusercontent.com/117126258/222578178-8dee7925-bb1d-4857-ad99-924f6c07ac48.png)
+
+Business Requirements
 ![2023-03-02](https://user-images.githubusercontent.com/117126258/222517815-69fff224-f08b-4959-81f0-cdc87ed884bb.png)
 **Table 1**
 ## Business operational constraints
