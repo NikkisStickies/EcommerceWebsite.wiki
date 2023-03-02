@@ -75,7 +75,7 @@ Website:
 -   Stickers drafts will first be sent to the customer, before mass producing or shipping, either via email or text.
 ## Business structure
 The business will be run at home with a printer that is made for making quality stickers. The sticker materials will be American Quality products. The process may include more people, but the business is mainly run and operated by Nicole Leser who is the CEO. The product manager is Tara Trom. There is another stakeholder who is contracted named Jack Leser. The end users who use the website are the ones we are providing the service too. 
-
+![2023-03-02 (1)](https://user-images.githubusercontent.com/117126258/222534870-c43dac8a-1901-4359-ac6f-2a3da62f3679.png)
 # Preliminary operational concept of proposed system
 
 ## Preliminary operational concept
