@@ -35,19 +35,23 @@
 * 7. Project Constraints
 * 8. Appendix
 ** 8.1 Acronyms and abbreviations
+# 9. Wireframes 
 
 ## List of Figures 
-* Figure 1: Mid-Fidelity Wireframe (https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis)
+* Figure 1: Mid-Fidelity Wireframe (Wireframes)
 
 ## List of Tables
-* Table 1: Non-Functional Requirements (https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis)
+* Table 1: Non-Functional Requirements (Business operational requirements)
 
 # Definitions
 E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
+Stickers: Photos that can be applied on surfaces that can be used for business and design purposes.
+
 
 # References 
 * SWEBOK 
 * ISO/IEC/IEEE 29148-2018
+* The sites that were referred to for this BRS were both Etsy and Amazon for their e-commerce business model and requirements. 
 
 # Acronyms and Abbreviations 
 * BRS: Business Requirements Specification
