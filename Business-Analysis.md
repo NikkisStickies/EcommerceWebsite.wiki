@@ -134,9 +134,10 @@ The constraits of performing the project within cost and schedule are aquiring s
 
 ## Mid-Fidelity Wireframe
 ### Shop All Page
-
+<img width="895" alt="Screen Shot 2023-03-02 at 12 31 47 PM" src="https://user-images.githubusercontent.com/45884571/222510173-0604f01c-787d-42f2-93fc-5aa7ab4e34d3.png">
 This is the “Shop All” page where you could look at different categories of stickers to browse through. There are three categories but it is scrollable if more categories are to be added. 
-<img width="903" alt="Screen Shot 2023-03-02 at 12 38 25 PM" src="https://user-images.githubusercontent.com/45884571/222508375-7687bee2-cdc1-46d2-9a94-505310987777.png">
+
+
 ### Shop - Funny Stickers Page
 <img width="895" alt="Screen Shot 2023-03-02 at 12 31 57 PM" src="https://user-images.githubusercontent.com/45884571/222506818-fa607d9e-a5d8-47b8-b620-a3743944a41a.png">
 When a user chooses the Funny Stickers category to browse through, they are redirected to this page called the “Shop - Funny Stickers” page. They have the option to either view the product in more detail or buy it now. They could filter through the option based on popularity, price, and size. 
@@ -146,7 +147,7 @@ When a user chooses the Funny Stickers category to browse through, they are redi
 When the user chooses the view the product details on a specific product they are directed to this page. They will have information about the product and have the option to either buy the product now or add it to the cart. If they chose to add to the cart they will be directed to the shopping cart page. 
 
 ### Shopping Cart Page
-<img width="899" alt="Screen Shot 2023-03-02 at 12 38 47 PM" src="https://user-images.githubusercontent.com/45884571/222508863-c874b5c8-8007-412f-beca-a97f2768c2f0.png"
+<img width="899" alt="Screen Shot 2023-03-02 at 12 38 47 PM" src="https://user-images.githubusercontent.com/45884571/222509974-8ae85c2f-62f1-41a7-91f9-9206040791fd.png">
 When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. They will see the total price on the side and be given the option to either continue shopping or checkout. 
 
 ### References 
