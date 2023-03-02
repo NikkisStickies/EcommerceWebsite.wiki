@@ -35,10 +35,10 @@
 * 7. Project Constraints
 * 8. Appendix
 ** 8.1 Acronyms and abbreviations
-# 9. Wireframes 
+# 9. Mid-Fidelity Wireframes 
 
 ## List of Figures 
-* Figure 1: Mid-Fidelity Wireframe (Wireframes)
+* Figure 1: Mid-Fidelity Wireframe (Mid-Fidelity Wireframes)
 
 ## List of Tables
 * Table 1: Non-Functional Requirements (Business operational requirements)
