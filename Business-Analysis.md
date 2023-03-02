@@ -154,7 +154,7 @@ When the user chooses the view the product details on a specific product they ar
 When the user enters this page there will be an itemized list of the items they wish to purchase. They could remove items from the cart they no longer want. They will see the total price on the side and be given the option to either continue shopping or checkout. 
 
 ### References 
-<a href="https://www.flaticon.com/free-stickers/have-a-nice-day" title="have a nice day stickers">Have a nice day stickers created by Stickers - Flaticon</a>
-<a href="https://www.flaticon.com/free-stickers/creativity" title="creativity stickers">Creativity stickers created by Stickers - Flaticon</a>
-https://www.flaticon.com/stickers-pack/love-364
+* <a href="https://www.flaticon.com/free-stickers/have-a-nice-day" title="have a nice day stickers">Have a nice day stickers created by Stickers - Flaticon</a>
+* <a href="https://www.flaticon.com/free-stickers/creativity" title="creativity stickers">Creativity stickers created by Stickers - Flaticon</a>
+* https://www.flaticon.com/stickers-pack/love-364
 
