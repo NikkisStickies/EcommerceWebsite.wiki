@@ -57,6 +57,9 @@ Stickers: Photos that can be applied on surfaces that can be used for business a
 * BRS: Business Requirements Specification
 * IEEE: Institute of Electrical and Electronics Engineers 
 * ISO: International Organization for Standardization
+*  DTC: Direct-to-consumer is a retail business model which sells products directly to customers.
+*  E-commerce: Electronic commerce is online business transactions and interactions that sell information, services and goods through telecommunication networks.
+*  SQL: Structured Query Language is an international language standard for database manipulation.
 
 
 Link to BRS: https://github.com/NikkisStickies/EcommerceWebsite/wiki/Business-Analysis
