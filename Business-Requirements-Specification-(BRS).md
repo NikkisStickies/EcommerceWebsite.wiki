@@ -40,9 +40,10 @@
 ## List of Figures 
 * Figure 1: Mid-Fidelity Wireframe (Mid-Fidelity Wireframes)
 * Figure 2: Business Structure Hierarchy (Business Structure)
+* Figure 3: Business Rules (Business Operational Policies and Rules)
 
 ## List of Tables
-* Table 1: Non-Functional Requirements (Business operational policies and rules)
+* Table 1: Non-Functional Requirements (Business Operational Policies and Rules)
 
 # Definitions
 E-commerce website: Electronic commerce is online business transactions and interactions that sell information, services, and goods through telecommunication networks.
