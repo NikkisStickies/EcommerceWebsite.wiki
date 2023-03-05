@@ -87,6 +87,7 @@ Website:
 ## Business structure
 The business will be run at home with a printer that is made for making quality stickers. The sticker materials will be American Quality products. The process may include more people, but the business is mainly run and operated by Nicole Leser who is the CEO. The product manager is Tara Trom. There is another stakeholder who is contracted named Jack Leser. The end users who use the website are the ones we are providing the service too. 
 > Business Hierarchy 
+
 ![2023-03-02 (2)](https://user-images.githubusercontent.com/117126258/222568051-22481d65-528e-4ded-bfa7-14df5fdadb80.png)
 **Figure 2**
 
