@@ -14,7 +14,12 @@
 * Software engineers: They help identify technical requirements for the product and determine how to implement such features. They weigh their own stake against those of the customer. 
 
 ## Identifying Stakeholders
-To identify stakeholders involved with the engineering process 
-
+To identify stakeholders involved with the engineering process we could use stakeholder analysis, brainstorming, and market research techniques. Stakeholder analysis is more of a structured approach to idetify the stakeholders based on their impact on the system. Brainstorming is used by getting a group of people together and bouncing ideas off one another about what stakeholders we would have. By using market analysis and research we will see what type of customers would benefit from the system. 
 
 ## Sources 
+* Goals: The objectives or results the system wants and expects to achieve. They could be elicited through the techniques described above. 
+* Domain Knowledge: Understanding of the enviornment the software system is being developed in. 
+* Stakeholders: Individuals or groups who ahve an interest and influence the systems requirements. 
+* Business rules: Guidelines to definie how the software system who operate and behave in ceratin situations. 
+* The operation enviornment: The hardware and software plateforms thatthe product will run on. 
+* The organizational enviornment:  The culture and structure of the organization using and devloping the software. 
