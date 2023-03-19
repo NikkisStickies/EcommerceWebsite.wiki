@@ -24,4 +24,4 @@ To identify stakeholders involved with the engineering process we could use stak
 * The operation enviornment: The hardware and software plateforms thatthe product will run on. 
 * The organizational enviornment:  The culture and structure of the organization using and devloping the software. 
 
-https://github.com/NikkisStickies/EcommerceWebsite/blob/main/User%20Characteristics.md
+Link to user characteristics: https://github.com/NikkisStickies/EcommerceWebsite/blob/main/User%20Characteristics.md
